@@ -1,0 +1,2 @@
+- package.json did not include "type": "module"
+- npm run server
