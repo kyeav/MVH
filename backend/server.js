@@ -1,11 +1,15 @@
+import "dotenv/config";
 import express from "express";
 import cors from "cors";
+import connectDB from "./config/mongodb.js"; // import the connectDB function from db.js file
 
 // initialise express application instance
 const app = express();
 
 // load port from env variable
 const port = process.env.PORT || 4000;
+
+connectDB(); // call the connectDB function to establish connection to MongoDB database
 
 // set up global middleware
 app.use(express.json()); // to pass incoming JS requests so that the data is available on request body
