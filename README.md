@@ -7,3 +7,4 @@
 - backend/routes is where we define API endpoints 
 - atlas account
     - edit IP access list entry to allow access from anywhere
+- cloudinary account
