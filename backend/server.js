@@ -3,6 +3,7 @@ import express from "express";
 import cors from "cors";
 import connectDB from "./config/mongodb.js";
 import connectCloudinary from "./config/cloudinary.js";
+import userRouter from "./routes/userRoutes.js";
 
 // initialise express application instance
 const app = express();
@@ -16,6 +17,8 @@ connectCloudinary();
 // set up global middleware
 app.use(express.json()); // to pass incoming JS requests so that the data is available on request body
 app.use(cors()); // all incoming requests can be made
+
+app.use("/api/users", userRouter); // route for user registration and login
 
 // healthcheck
 app.get("/", (req, res) => {
