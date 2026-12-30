@@ -2,7 +2,7 @@
 - npm run server
 - backend/config stores setup and initialisation logic for external services and connections (e.g. connecting to MongoDB database, configuring cloudinary, etc.)
 - backend/controllers contains requests and logic for each feature of the application, it reads request data, coordinates models, sends back status and JSON responses 
-- backend/middleware houses reusable functions that runs between incoming requests and final routes, used to store authentication, authorisation, file uploads, error handling, etc.
+- backend/middleware houses reusable functions (for protecting and ensuring that only the admin has access to certain things) that runs between incoming requests and final routes, used to store authentication, authorisation, file uploads, error handling, etc.
 - backend/models is where we define database schema structures (users, rooms, bookings, etc.) and relationship model methods, etc.
 - backend/routes is where we define API endpoints 
 - atlas account
