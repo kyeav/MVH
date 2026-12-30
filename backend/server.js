@@ -4,6 +4,7 @@ import cors from "cors";
 import connectDB from "./config/mongodb.js";
 import connectCloudinary from "./config/cloudinary.js";
 import userRouter from "./routes/userRoutes.js";
+import roomRouter from "./routes/roomRoutes.js";
 
 // initialise express application instance
 const app = express();
@@ -19,6 +20,7 @@ app.use(express.json()); // to pass incoming JS requests so that the data is ava
 app.use(cors()); // all incoming requests can be made
 
 app.use("/api/users", userRouter); // route for user registration and login
+app.use("/api/rooms", roomRouter);
 
 // healthcheck
 app.get("/", (req, res) => {
