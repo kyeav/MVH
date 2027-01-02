@@ -2,7 +2,7 @@ import jwt from "jsonwebtoken";
 import User from "../models/userModel.js";
 // create authentication and authorisation
 
-// create protection middleware for users by verifying their JWT
+// create protection middleware for users by verifying their JWT (login token)
 export const protect = async (req, res, next) => {
   // define token
   let token;

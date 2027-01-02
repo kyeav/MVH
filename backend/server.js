@@ -5,6 +5,7 @@ import connectDB from "./config/mongodb.js";
 import connectCloudinary from "./config/cloudinary.js";
 import userRouter from "./routes/userRoutes.js";
 import roomRouter from "./routes/roomRoutes.js";
+import bookingRouter from "./routes/bookingRoutes.js";
 
 // initialise express application instance
 const app = express();
@@ -21,6 +22,7 @@ app.use(cors()); // all incoming requests can be made
 
 app.use("/api/users", userRouter); // route for user registration and login
 app.use("/api/rooms", roomRouter);
+app.use("/api/bookings", bookingRouter);
 
 // healthcheck
 app.get("/", (req, res) => {
